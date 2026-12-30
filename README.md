@@ -1,20 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Dhanush N – Portfolio
 
-# Run and deploy your AI Studio app
+🔗 **Live:** https://portfolio-puce-three-bior7dx8a8.vercel.app
 
-This contains everything you need to run your app locally.
+Personal portfolio of Dhanush N, Software Development Engineer and B.Tech AI & Data Science student.
 
-View your app in AI Studio: https://ai.studio/apps/07add5da-f0ed-4e05-abd4-6ba62f70843a
+## Sections
+About · Projects · Skills · Education & Achievements · Contact
 
-## Run Locally
+## Built with
+React, TypeScript, Vite, Three.js, Tailwind CSS
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+    npm install
+    npm run dev
